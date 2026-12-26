@@ -19,11 +19,13 @@ details{background:#fff;border-radius:12px;padding:14px 16px;margin:10px 0;box-s
 .sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);padding:12px 16px;box-shadow:0 -4px 18px rgba(0,0,0,.12)}
 .sticky .btn{max-width:640px;margin:0 auto;padding:15px}
 .mockup{max-width:420px;width:92%;margin:24px auto 6px;display:block;border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.28)}
-.carousel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
-.slide{flex:0 0 78%;max-width:320px;scroll-snap-align:center;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.10)}
+.carousel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 14px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.slide{flex:0 0 calc((100% - 14px)*0.6667);scroll-snap-align:start;margin:0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.10)}
 .slide img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
 .slide figcaption{padding:12px 14px;font-size:15px;line-height:1.4}
-.hint{color:#78909c;font-size:14px;margin:-6px 0 10px}
+.hint{display:flex;align-items:center;gap:10px;color:#263238;font-size:18px;font-weight:900;margin:-2px 0 12px}
+.hint .arrow{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;flex:0 0 42px;border-radius:50%;background:#d84315;color:#fff;font-size:26px;font-weight:900;line-height:1;box-shadow:0 6px 16px rgba(216,67,21,.4);animation:nudge 1.2s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
 @media(max-width:480px){h1{font-size:34px}.sub{font-size:17px}}
 </style></head><body>
 <header class="hero"><span class="badge">📚 VOLTA ÀS AULAS 2027</span>
@@ -44,7 +46,7 @@ details{background:#fff;border-radius:12px;padding:14px 16px;margin:10px 0;box-s
 <li>Notas, reuniões e metas do ano</li>
 <li>PDF A4 — imprime em casa ou na papelaria, quantas vezes quiser</li>
 </ul></div>
-<h2 class="sec">Na rotina de quem ensina</h2><p class="hint">Arraste para o lado →</p><div class="carousel" aria-label="Carrossel de imagens do planner em uso"><figure class="slide"><img src="assets/prova-1.webp" alt="Professora a usar o planner impresso" loading="lazy"><figcaption>Planejamento semanal pronto para preencher na mesa da sala.</figcaption></figure><figure class="slide"><img src="assets/prova-2.webp" alt="Professora a usar o planner impresso" loading="lazy"><figcaption>Calendário do ano à mão, sem perder nenhuma data.</figcaption></figure><figure class="slide"><img src="assets/prova-3.webp" alt="Professora a usar o planner impresso" loading="lazy"><figcaption>Organização em casa, antes da semana começar.</figcaption></figure><figure class="slide"><img src="assets/prova-4.webp" alt="Professora a usar o planner impresso" loading="lazy"><figcaption>Chamada e turma controladas num só lugar.</figcaption></figure><figure class="slide"><img src="assets/prova-5.webp" alt="Professora a usar o planner impresso" loading="lazy"><figcaption>Reuniões e notas registadas sem folhas soltas.</figcaption></figure><figure class="slide"><img src="assets/prova-6.webp" alt="Professora a usar o planner impresso" loading="lazy"><figcaption>Imprime, encaderna e leva para a escola.</figcaption></figure></div>
+<h2 class="sec">Na rotina de quem ensina</h2><p class="hint"><strong>Arraste para o lado para ver mais</strong><span class="arrow" aria-hidden="true">➜</span></p><div class="carousel" aria-label="Carrossel de imagens do planner em uso"><figure class="slide"><img src="assets/prova-1.webp" alt="Professora a usar o planner impresso" loading="lazy"><figcaption>Planejamento semanal pronto para preencher na mesa da sala.</figcaption></figure><figure class="slide"><img src="assets/prova-2.webp" alt="Professora a usar o planner impresso" loading="lazy"><figcaption>Calendário do ano à mão, sem perder nenhuma data.</figcaption></figure><figure class="slide"><img src="assets/prova-3.webp" alt="Professora a usar o planner impresso" loading="lazy"><figcaption>Organização em casa, antes da semana começar.</figcaption></figure><figure class="slide"><img src="assets/prova-4.webp" alt="Professora a usar o planner impresso" loading="lazy"><figcaption>Chamada e turma controladas num só lugar.</figcaption></figure><figure class="slide"><img src="assets/prova-5.webp" alt="Professora a usar o planner impresso" loading="lazy"><figcaption>Reuniões e notas registadas sem folhas soltas.</figcaption></figure><figure class="slide"><img src="assets/prova-6.webp" alt="Professora a usar o planner impresso" loading="lazy"><figcaption>Imprime, encaderna e leva para a escola.</figcaption></figure></div>
 <div class="card price"><div class="old">De R$29,90</div><div class="new">R$14,90</div>
 <p class="pay">Pagamento único no Pix ou cartão<br>Acesso imediato após o pagamento</p>
 <a class="btn" href="https://pay.cakto.com.br/3d85bqn_1553186">Quero meu Planner 2027</a>
