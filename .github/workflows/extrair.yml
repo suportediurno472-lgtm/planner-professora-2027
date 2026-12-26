@@ -1,0 +1,26 @@
+name: Extrair pagina
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  extrair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extrair e confirmar
+        run: |
+          unzip -o planner-professora-pagina.zip
+          rm planner-professora-pagina.zip
+          if [ ! -f index.html ]; then
+            src=$(dirname "$(find . -path ./.git -prune -o -path ./.github -prune -o -name index.html -print | head -n 1)")
+            if [ -n "$src" ] && [ "$src" != "." ]; then
+              cp -a "$src"/. .
+              rm -rf "$src"
+            fi
+          fi
+          ls -la
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Extrair pagina Planner" || exit 0
+          git push
